@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cold-chain-ai"
+version = "0.1.0"
+description = "Modular AI decision intelligence platform for cold-chain clinical trial logistics."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "CAPSTONE Team" }
+]
+dependencies = [
+  "imbalanced-learn>=0.12",
+  "matplotlib>=3.8",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "plotly>=5.24",
+  "scikit-learn>=1.3",
+  "shap>=0.46",
+  "streamlit>=1.33",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
